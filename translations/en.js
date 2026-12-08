@@ -125,9 +125,10 @@ export default {
 
     // Coach Dave Sponsorship
     'Sponsored': 'Sponsored',
-    'Looking for iRacing Setups?': 'Looking for iRacing Setups?',
-    'Grab a setup from Coach Dave Academy, developed by professional sim racers and engineers.': 'Grab a setup from Coach Dave Academy, developed by professional sim racers and engineers.',
-    'Browse Setups': 'Browse Setups',
+    'Pro iRacing setups, every week': 'Pro iRacing setups, every week',
+    'Built and tested by 10k+ iRating drivers for every car and track, and installed for you by Coach Dave Delta.':
+      'Built and tested by 10k+ iRating drivers for every car and track, and installed for you by Coach Dave Delta.',
+    'Get iRacing setups': 'Get iRacing setups',
 
     'Ignore past weeks': 'Ignore past weeks',
 

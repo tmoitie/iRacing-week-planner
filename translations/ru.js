@@ -121,9 +121,10 @@ export default {
 
     // Coach Dave Sponsorship
     'Sponsored': 'На правах рекламы',
-    'Looking for iRacing Setups?': 'Ищете сетапы для iRacing?',
-    'Grab a setup from Coach Dave Academy, developed by professional sim racers and engineers.': 'Возьмите сетап от Coach Dave Academy от профессиональных симрейсеров и инженеров.',
-    'Browse Setups': 'Посмотреть сетапы',
+    'Pro iRacing setups, every week': 'Профессиональные сетапы для iRacing каждую неделю',
+    'Built and tested by 10k+ iRating drivers for every car and track, and installed for you by Coach Dave Delta.':
+      'Гонщики с iRating от 10 000 создают и тестируют сетапы для каждой машины и трассы. Coach Dave Delta установит их за вас.',
+    'Get iRacing setups': 'Получить сетапы для iRacing',
     'Ignore past weeks': 'Игнорировать прошедшие недели',
 
     // Rain
