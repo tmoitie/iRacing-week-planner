@@ -326,7 +326,7 @@ exports[`components/App renders correctly 1`] = `
           >
             <a
               class="sponsoredLink"
-              href="https://coachdaveacademy.com/product/iracing-setup-subscription/?ref=weekly_planner"
+              href="https://coachdaveacademy.com/iracing-setups/?utm_source=iracing-week-planner&utm_medium=sponsorship&utm_campaign=weekly-planner"
               rel="sponsored"
             >
               <h4
@@ -337,17 +337,17 @@ exports[`components/App renders correctly 1`] = `
               <h3
                 class="sponsoredTitle"
               >
-                Looking for iRacing Setups?
+                Pro iRacing setups, every week
               </h3>
               <p
                 class="sponsoredBody"
               >
-                Grab a setup from Coach Dave Academy, developed by professional sim racers and engineers.
+                Built and tested by 10k+ iRating drivers for every car and track, and installed for you by Coach Dave Delta.
               </p>
               <p
                 class="btn btn-primary button"
               >
-                Browse Setups
+                Get iRacing setups
               </p>
             </a>
           </div>

@@ -133,10 +133,10 @@ export default {
 
     // Coach Dave Sponsorship
     'Sponsored': 'Sponzorováno',
-    'Looking for iRacing Setups?': 'Hledáte setupy pro iRacing?',
-    'Grab a setup from Coach Dave Academy, developed by professional sim racers and engineers.':
-      'Pořiďte si setup od Coach Dave Academy, vyvinutý profesionálními sim závodníky a inženýry.',
-    'Browse Setups': 'Procházet setupy',
+    'Pro iRacing setups, every week': 'Profesionální setupy pro iRacing každý týden',
+    'Built and tested by 10k+ iRating drivers for every car and track, and installed for you by Coach Dave Delta.':
+      'Setupy pro každé auto a každou trať vytvářejí a testují jezdci s iRatingem 10 000 a více. Coach Dave Delta je za vás nainstaluje.',
+    'Get iRacing setups': 'Získat setupy pro iRacing',
     'Ignore past weeks': 'Ignorovat předchozí týdny',
 
     // Rain

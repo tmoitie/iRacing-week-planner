@@ -118,9 +118,10 @@ export default {
 
     // Coach Dave Sponsorship - DeepL ML translated @todo human translations
     'Sponsored': 'Sponsorlu',
-    'Looking for iRacing Setups?': 'iRacing setuplar mı arıyorsunuz?',
-    'Grab a setup from Coach Dave Academy, developed by professional sim racers and engineers.': 'Profesyonel simülasyon setup ve mühendisleri tarafından geliştirilen Coach Dave Academy\'den bir kurulum alın.',
-    'Browse Setups': 'Setuplar Gözat',
+    'Pro iRacing setups, every week': 'Her hafta profesyonel iRacing ayarları',
+    'Built and tested by 10k+ iRating drivers for every car and track, and installed for you by Coach Dave Delta.':
+      'iRating puanı en az 10.000 olan sürücüler her araç ve pist için ayarları hazırlayıp test eder. Coach Dave Delta bu ayarları sizin için yükler.',
+    'Get iRacing setups': 'iRacing ayarlarını al',
     'Ignore past weeks': 'Geçmiş haftaları yok say',
 
     // Rain

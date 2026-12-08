@@ -125,9 +125,10 @@ export default {
 
     // Coach Dave Sponsorship
     'Sponsored': '赞助',
-    'Looking for iRacing Setups?': '在寻找 iRacing 调校方案吗？',
-    'Grab a setup from Coach Dave Academy, developed by professional sim racers and engineers.': '从 Coach Dave 学院获取调校方案，由专业模拟赛车手和工程师开发。',
-    'Browse Setups': '浏览调校方案',
+    'Pro iRacing setups, every week': '每周更新的专业 iRacing 调校方案',
+    'Built and tested by 10k+ iRating drivers for every car and track, and installed for you by Coach Dave Delta.':
+      'iRating 达到 10,000 或以上的车手为每辆车和每条赛道制作并测试调校方案，由 Coach Dave Delta 为你安装。',
+    'Get iRacing setups': '获取 iRacing 调校方案',
     'Ignore past weeks': '忽略过去的周',
 
     // Rain
