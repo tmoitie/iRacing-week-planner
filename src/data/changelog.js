@@ -2,6 +2,12 @@ import moment from 'moment';
 
 export default [
   {
+    date: moment('2026-12-15 00:00:00').utc(),
+    items: [
+      'Update to 2027S1',
+    ],
+  },
+  {
     date: moment('2026-09-15 00:00:00').utc(),
     items: [
       'Update to 2026S4',
