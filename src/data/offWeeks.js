@@ -92,25 +92,49 @@ export default {
     ],
   },
   // 492 │ 6465   │ Sports Car  │ C     │ IMSA Michelin Pilot Challenge Series | 2026-09-26
-  6465: {
+  // 6465: {
+  //   offWeeks: [
+  //     0.1, 1.1, 2.1, 3.1, 4.1, 5.1,
+  //   ],
+  // },
+  // 572 │ 6466   │ Sports Car  │ C     │ IMSA Sportscar Endurance Challenge | 2026-09-19
+  // 6466: {
+  //   offWeeks: [
+  //     1.1, 2.1, 3.1, 4.1, 5.1,
+  //   ],
+  // },
+  // 331 │ 6483   │ Sports Car  │ B     │ Global Endurance Tour | 2026-09-26
+  // 6483: {
+  //   offWeeks: [
+  //     0.1, 1.1, 2.1, 3.1, 4.1, 5.1,
+  //   ],
+  // },
+  // 419 │ 6486   │ Sports Car  │ B     │ IMSA Endurance Series | 2026-09-19
+  // 6486: {
+  //   offWeeks: [
+  //     1.1, 2.1, 3.1, 4.1, 5.1,
+  //   ],
+  // },
+  // 492 │ 6650   │ Sports Car  │ C     │ IMSA Michelin Pilot Challenge Series | 2026-12-26
+  6650: {
     offWeeks: [
       0.1, 1.1, 2.1, 3.1, 4.1, 5.1,
     ],
   },
-  // 572 │ 6466   │ Sports Car  │ C     │ IMSA Sportscar Endurance Challenge | 2026-09-19
-  6466: {
+  // 572 │ 6651   │ Sports Car  │ C     │ IMSA Sportscar Endurance Challenge | 2026-12-19
+  6651: {
     offWeeks: [
       1.1, 2.1, 3.1, 4.1, 5.1,
     ],
   },
-  // 331 │ 6483   │ Sports Car  │ B     │ Global Endurance Tour | 2026-09-26
-  6483: {
+  // 331 │ 6668   │ Sports Car  │ B     │ Global Endurance Tour | 2026-12-26
+  6668: {
     offWeeks: [
       0.1, 1.1, 2.1, 3.1, 4.1, 5.1,
     ],
   },
-  // 419 │ 6486   │ Sports Car  │ B     │ IMSA Endurance Series | 2026-09-19
-  6486: {
+  // 419 │ 6671   │ Sports Car  │ B     │ IMSA Endurance Series | 2026-12-19
+  6671: {
     offWeeks: [
       1.1, 2.1, 3.1, 4.1, 5.1,
     ],
