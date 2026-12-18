@@ -84,6 +84,11 @@ export default function AboutModal({ onClose, isOpen }: Props) {
           <li className={`${styles['col-md-3']} ${styles['col-sm-4']} ${styles['col-xs-6']}`}>
             Rafał Znany
           </li>
+          <li className={`${styles['col-md-3']} ${styles['col-sm-4']} ${styles['col-xs-6']}`}>
+            <a href="https://github.com/CtrlAltDale" target="_blank" rel="noreferrer">
+              Dale Driggs
+            </a>
+          </li>
         </ul>
 
         <h3>{t('Changelog')}</h3>
